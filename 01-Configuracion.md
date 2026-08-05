@@ -25,8 +25,7 @@ git config --global user.name "Tu Nombre"
 git config --global user.email "tu@correo.com"
 ```
 
-
-### 5. Ver tu configuración actualConfigurar nombrede perfil de git
+### 5. Ver tu configuración actual
 
 ```git
 git config --global --list
