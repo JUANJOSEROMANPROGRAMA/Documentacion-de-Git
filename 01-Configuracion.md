@@ -30,3 +30,10 @@ git config --global user.email "tu@correo.com"
 ```git
 git config --global --list
 ```
+
+### 6. establece `main` como rama predeterminada para nuevos repositorios.
+
+```
+git config --global init.defaultbranch main
+
+```
