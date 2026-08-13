@@ -21,8 +21,8 @@ git config --global -e
 ### 4. Configurar  nombre y correo de perfil de git
 
 ```git
-git config --global user.name "Tu Nombre"
-git config --global user.email "tu@correo.com"
+git config --global user.name "Juan Jose Roman Bernal-linux"
+git config --global user.email "juanjoroman1010@gmail.com"
 ```
 
 ### 5. Ver tu configuración actual
